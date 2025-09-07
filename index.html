@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pesquisa de Satisfação Seteg</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Pesquisa de Satisfação Seteg</h1>
+  <p>
+    Olá,<br>
+    Nós da Seteg prezamos por um relacionamento cada vez mais próximo e transparente com nossos clientes. Por isso, sua opinião é fundamental para que possamos aprimorar continuamente a qualidade do nosso atendimento e dos serviços que oferecemos.<br>
+    Preparamos um breve formulário para que você possa compartilhar sua experiência conosco. Suas respostas serão de grande valor para toda a nossa equipe e nos ajudarão a evoluir ainda mais.<br>
+    Agradecemos desde já sua colaboração e sinceridade.
+  </p>
+
+  <!-- Campo de Nome -->
+  <div class="question">
+    <label for="nome">Por favor, informe seu nome para identificação:</label>
+    <input type="text" id="nome" placeholder="Digite seu nome aqui..." />
+  </div>
+
+  <!-- Pergunta 1 -->
+  <div class="question">
+    <label for="rating-q1">1. De 0 a 10 qual nota você atribui ao trabalho da Seteg?</label>
+    <div class="rating" id="rating-q1" role="radiogroup" aria-labelledby="rating-q1">
+      <button type="button" aria-label="Nota 0" tabindex="0">0</button>
+      <button type="button" aria-label="Nota 1" tabindex="0">1</button>
+      <button type="button" aria-label="Nota 2" tabindex="0">2</button>
+      <button type="button" aria-label="Nota 3" tabindex="0">3</button>
+      <button type="button" aria-label="Nota 4" tabindex="0">4</button>
+      <button type="button" aria-label="Nota 5" tabindex="0">5</button>
+      <button type="button" aria-label="Nota 6" tabindex="0">6</button>
+      <button type="button" aria-label="Nota 7" tabindex="0">7</button>
+      <button type="button" aria-label="Nota 8" tabindex="0">8</button>
+      <button type="button" aria-label="Nota 9" tabindex="0">9</button>
+      <button type="button" aria-label="Nota 10" tabindex="0">10</button>
+    </div>
+  </div>
+
+  <!-- Pergunta 2 -->
+  <div class="question">
+    <label for="rating-q2">2. De 0 a 10 o quanto você está satisfeito com o seu relacionamento com nossa equipe?</label>
+    <div class="rating" id="rating-q2" role="radiogroup" aria-labelledby="rating-q2">
+      <button type="button" aria-label="Nota 0" tabindex="0">0</button>
+      <button type="button" aria-label="Nota 1" tabindex="0">1</button>
+      <button type="button" aria-label="Nota 2" tabindex="0">2</button>
+      <button type="button" aria-label="Nota 3" tabindex="0">3</button>
+      <button type="button" aria-label="Nota 4" tabindex="0">4</button>
+      <button type="button" aria-label="Nota 5" tabindex="0">5</button>
+      <button type="button" aria-label="Nota 6" tabindex="0">6</button>
+      <button type="button" aria-label="Nota 7" tabindex="0">7</button>
+      <button type="button" aria-label="Nota 8" tabindex="0">8</button>
+      <button type="button" aria-label="Nota 9" tabindex="0">9</button>
+      <button type="button" aria-label="Nota 10" tabindex="0">10</button>
+    </div>
+  </div>
+
+  <!-- Pergunta 3 -->
+  <div class="question">
+    <label for="rating-q3">3. De 0 a 10 o quão efetiva é a comunicação com os canais de acesso a Seteg?</label>
+    <div class="rating" id="rating-q3" role="radiogroup" aria-labelledby="rating-q3">
+      <button type="button" aria-label="Nota 0" tabindex="0">0</button>
+      <button type="button" aria-label="Nota 1" tabindex="0">1</button>
+      <button type="button" aria-label="Nota 2" tabindex="0">2</button>
+      <button type="button" aria-label="Nota 3" tabindex="0">3</button>
+      <button type="button" aria-label="Nota 4" tabindex="0">4</button>
+      <button type="button" aria-label="Nota 5" tabindex="0">5</button>
+      <button type="button" aria-label="Nota 6" tabindex="0">6</button>
+      <button type="button" aria-label="Nota 7" tabindex="0">7</button>
+      <button type="button" aria-label="Nota 8" tabindex="0">8</button>
+      <button type="button" aria-label="Nota 9" tabindex="0">9</button>
+      <button type="button" aria-label="Nota 10" tabindex="0">10</button>
+    </div>
+  </div>
+
+  <!-- Pergunta 4 -->
+  <div class="question">
+    <label for="rating-q4">4. De 0 a 10 o quanto você nos indicaria a um amigo, familiar ou parceiro de negócios?</label>
+    <div class="rating" id="rating-q4" role="radiogroup" aria-labelledby="rating-q4">
+      <button type="button" aria-label="Nota 0" tabindex="0">0</button>
+      <button type="button" aria-label="Nota 1" tabindex="0">1</button>
+      <button type="button" aria-label="Nota 2" tabindex="0">2</button>
+      <button type="button" aria-label="Nota 3" tabindex="0">3</button>
+      <button type="button" aria-label="Nota 4" tabindex="0">4</button>
+      <button type="button" aria-label="Nota 5" tabindex="0">5</button>
+      <button type="button" aria-label="Nota 6" tabindex="0">6</button>
+      <button type="button" aria-label="Nota 7" tabindex="0">7</button>
+      <button type="button" aria-label="Nota 8" tabindex="0">8</button>
+      <button type="button" aria-label="Nota 9" tabindex="0">9</button>
+      <button type="button" aria-label="Nota 10" tabindex="0">10</button>
+    </div>
+  </div>
+
+  <!-- Feedback -->
+  <div class="question">
+    <label for="feedback">5. Quais suas sugestões de melhorias, elogios e feedbacks gerais?</label>
+    <textarea id="feedback" placeholder="Digite sua resposta aqui..."></textarea>
+  </div>
+
+  <!-- Botão Enviar -->
+  <button type="button" id="submit-btn">Enviar Respostas</button>
+
+  <script>
+    // Marcar botão selecionado
+    document.querySelectorAll('.rating').forEach(ratingGroup => {
+      ratingGroup.addEventListener('click', function(e) {
+        if (e.target.tagName === 'BUTTON') {
+          this.querySelectorAll('button').forEach(btn => btn.classList.remove('selected'));
+          e.target.classList.add('selected');
+        }
+      });
+    });
+
+    // Enviar para Google Sheets + receber e-mail
+    document.getElementById('submit-btn').addEventListener('click', async function() {
+      const ratings = [];
+      const unanswered = [];
+
+      // Verifica cada grupo de avaliação
+      document.querySelectorAll('.rating').forEach((group, index) => {
+        const selected = group.querySelector('.selected');
+        if (selected) {
+          ratings.push(selected.textContent);
+        } else {
+          ratings.push(null);
+          unanswered.push(`Pergunta ${index + 1}`);
+        }
+      });
+
+      // Verifica o campo de nome
+      const nome = document.getElementById('nome').value.trim();
+      if (nome === '') {
+        unanswered.push('Campo de nome');
+      }
+
+      // Verifica o campo de feedback
+      const feedback = document.getElementById('feedback').value.trim();
+      if (feedback === '') {
+        unanswered.push('Campo de feedback');
+      }
+
+      // Validação: todos os campos obrigatórios
+      if (unanswered.length > 0) {
+        const message = `❌ Por favor, preencha os seguintes campos antes de enviar:\n\n• ` + unanswered.join('\n• ');
+        alert(message);
+        return;
+      }
+
+      // 🔁 Substitua ESTA URL pela sua Web App URL do Google Apps Script
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbxuZ7UzeoMTwm72Yut43-U_cx7p4HxeBGk3JbjyqFKig5xu-0i5WP4aJgg7rCWaqAjgJg/exec';
+
+      try {
+        const response = await fetch(scriptURL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({ nome, ratings, feedback })
+        });
+
+        alert('✅ Obrigado! Sua resposta foi registrada com sucesso.');
+
+        // Limpar formulário após envio
+        document.querySelectorAll('.rating button').forEach(btn => btn.classList.remove('selected'));
+        document.getElementById('nome').value = '';
+        document.getElementById('feedback').value = '';
+
+      } catch (error) {
+        alert('❌ Ocorreu um erro ao enviar sua resposta. Tente novamente mais tarde.');
+        console.error('Erro:', error);
+      }
+    });
+  </script>
+</body>
+</html>
